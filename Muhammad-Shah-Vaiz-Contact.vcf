@@ -1,0 +1,12 @@
+BEGIN:VCARD
+VERSION:3.0
+FN:Muhammad Shah Vaiz
+N:Vaiz;Muhammad Shah;;;
+ORG:Fossil Energy (Pvt) Limited
+TITLE:IT Department
+TEL;TYPE=CELL,VOICE:+923151307237
+TEL;TYPE=WORK,VOICE:+923151307237
+EMAIL;TYPE=WORK:shahvaiz@fossilpk.com
+URL:https://fossilpk.com
+ADR;TYPE=WORK:;;23-B, Lalazar, Off M.T Khan Road;Karachi;;;Pakistan
+END:VCARD
